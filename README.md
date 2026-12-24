@@ -1,8 +1,7 @@
 # data-simulator-elt
 
-> **Paused (November 2026).** The AWS resources are torn down to save cost, so nothing is
-> ingesting; the code, infrastructure and CI are all here. [Resuming](#resuming) brings it
-> back.
+> **Moved to [demo-elt-analytics](https://github.com/amcaughan-personal/demo-elt-analytics/tree/main/elt),**
+> as the ELT half of one repository, with its full history. This one is archived.
 
 Pulls a small payments business's data from an external API into a raw zone in S3,
 incrementally, for querying with Athena. The source is the
